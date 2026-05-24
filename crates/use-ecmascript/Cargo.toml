@@ -1,0 +1,33 @@
+[package]
+name = "use-ecmascript"
+description = "ECMAScript edition and target primitives for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-ecmascript"
+keywords = ["ecmascript", "javascript", "target", "edition"]
+categories = ["development-tools", "parser-implementations"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { workspace = true, optional = true }
+
+[[example]]
+name = "ecmascript_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

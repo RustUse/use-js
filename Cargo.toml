@@ -1,0 +1,98 @@
+[workspace]
+members = [
+    "crates/use-js",
+    "crates/use-ecmascript",
+    "crates/use-js-identifier",
+    "crates/use-js-keyword",
+    "crates/use-js-value",
+    "crates/use-js-module",
+    "crates/use-js-import",
+    "crates/use-js-export",
+    "crates/use-ts",
+    "crates/use-tsconfig",
+    "crates/use-node-js",
+    "crates/use-deno",
+    "crates/use-bun",
+    "crates/use-package-json",
+    "crates/use-npm",
+    "crates/use-pnpm",
+    "crates/use-yarn",
+    "crates/use-vite",
+    "crates/use-react",
+    "crates/use-vue",
+    "crates/use-nuxt",
+    "crates/use-astro",
+    "crates/use-angular",
+    "crates/use-preact",
+    "crates/use-svelte",
+    "crates/use-solid",
+    "crates/use-jquery",
+    "crates/use-qwik",
+    "crates/use-lit",
+    "crates/use-next",
+    "crates/use-remix",
+    "crates/use-storybook",
+]
+resolver = "2"
+
+[workspace.package]
+authors = ["RustUse Contributors"]
+edition = "2024"
+homepage = "https://rustuse.org"
+license = "MIT OR Apache-2.0"
+publish = false
+repository = "https://github.com/RustUse/use-js"
+rust-version = "1.95.0"
+version = "0.0.1"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[workspace.metadata.rustuse.release]
+publish = false
+versioning = "lockstep-0.x"
+first-publish-candidates = [
+    "use-ecmascript",
+    "use-js-identifier",
+    "use-js-keyword",
+    "use-js-value",
+    "use-js-module",
+    "use-ts",
+    "use-node-js",
+    "use-deno",
+    "use-bun",
+    "use-package-json",
+    "use-npm",
+    "use-pnpm",
+    "use-yarn",
+    "use-vite",
+    "use-nuxt",
+    "use-js-import",
+    "use-js-export",
+    "use-tsconfig",
+    "use-react",
+    "use-vue",
+    "use-astro",
+    "use-angular",
+    "use-preact",
+    "use-svelte",
+    "use-solid",
+    "use-jquery",
+    "use-qwik",
+    "use-lit",
+    "use-next",
+    "use-remix",
+    "use-storybook",
+    "use-js",
+]
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+expect_used = "warn"
+multiple_crate_versions = "allow"
+nursery = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+todo = "deny"
+unimplemented = "deny"
+unwrap_used = "warn"

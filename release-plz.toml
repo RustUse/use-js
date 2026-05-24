@@ -1,0 +1,219 @@
+[workspace]
+release = false
+release_always = false
+changelog_update = false
+pr_labels = ["release"]
+max_analyze_commits = 2000
+
+[[package]]
+name = "use-ecmascript"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-identifier"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-keyword"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-value"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-module"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-import"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js-export"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-ts"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-tsconfig"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-node-js"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-deno"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-bun"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-package-json"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-npm"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-pnpm"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-yarn"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-vite"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-react"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-vue"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-nuxt"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-astro"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-angular"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-preact"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-svelte"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-solid"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-jquery"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-qwik"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-lit"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-next"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-remix"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-storybook"
+release = true
+version_group = "rustuse-js"
+
+[[package]]
+name = "use-js"
+release = true
+version_group = "rustuse-js"
+changelog_update = true
+changelog_path = "./CHANGELOG.md"
+changelog_include = [
+    "use-ecmascript",
+    "use-js-identifier",
+    "use-js-keyword",
+    "use-js-value",
+    "use-js-module",
+    "use-js-import",
+    "use-js-export",
+    "use-ts",
+    "use-tsconfig",
+    "use-node-js",
+    "use-deno",
+    "use-bun",
+    "use-package-json",
+    "use-npm",
+    "use-pnpm",
+    "use-yarn",
+    "use-vite",
+    "use-react",
+    "use-vue",
+    "use-nuxt",
+    "use-astro",
+    "use-angular",
+    "use-preact",
+    "use-svelte",
+    "use-solid",
+    "use-jquery",
+    "use-qwik",
+    "use-lit",
+    "use-next",
+    "use-remix",
+    "use-storybook",
+]
+
+[changelog]
+header = """# Changelog
+
+## Unreleased
+"""
+protect_breaking_commits = true
+sort_commits = "oldest"
+commit_parsers = [
+    { message = "^feat(?:\\([^)]+\\))?!?: .+", group = "Added" },
+    { message = "^fix(?:\\([^)]+\\))?!?: .+", group = "Fixed" },
+    { message = "^security(?:\\([^)]+\\))?!?: .+", group = "Security" },
+    { message = "^(?:refactor|perf|change)(?:\\([^)]+\\))?!?: .+", group = "Changed" },
+    { message = "^docs(?:\\([^)]+\\))?!?: .+", group = "Documentation" },
+    { message = "^(?:build|ci|chore|deps|test)(?:\\([^)]+\\))?!?: .+", group = "Tooling" },
+    { footer = "^changelog: ?ignore$", skip = true },
+    { message = "^.*", group = "Changed" },
+]

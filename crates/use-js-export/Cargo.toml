@@ -1,0 +1,26 @@
+[package]
+name = "use-js-export"
+description = "JavaScript export metadata primitives for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-js-export"
+keywords = ["javascript", "export", "module"]
+categories = ["development-tools", "parser-implementations"]
+
+[dependencies]
+use-js-module = { version = "0.0.1", path = "../use-js-module" }
+
+[[example]]
+name = "js_export_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

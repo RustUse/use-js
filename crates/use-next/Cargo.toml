@@ -1,0 +1,23 @@
+[package]
+name = "use-next"
+description = "Next.js primitive metadata for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-next"
+keywords = ["nextjs", "react", "frontend"]
+categories = ["development-tools", "web-programming"]
+
+[[example]]
+name = "next_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

@@ -1,0 +1,33 @@
+[package]
+name = "use-package-json"
+description = "package.json metadata primitives for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-package-json"
+keywords = ["package", "json", "npm", "metadata"]
+categories = ["development-tools", "config"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { workspace = true, optional = true }
+
+[[example]]
+name = "package_json_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

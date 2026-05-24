@@ -1,0 +1,23 @@
+[package]
+name = "use-js-value"
+description = "JavaScript-like primitive value metadata for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-js-value"
+keywords = ["javascript", "value", "primitive"]
+categories = ["development-tools", "data-structures"]
+
+[[example]]
+name = "js_value_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

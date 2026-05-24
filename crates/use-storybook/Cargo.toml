@@ -1,0 +1,26 @@
+[package]
+name = "use-storybook"
+description = "Storybook primitive metadata for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-storybook"
+keywords = ["storybook", "components", "frontend"]
+categories = ["development-tools", "web-programming"]
+
+[dependencies]
+use-js-identifier = { version = "0.0.1", path = "../use-js-identifier" }
+
+[[example]]
+name = "storybook_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true

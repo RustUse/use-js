@@ -1,0 +1,23 @@
+[package]
+name = "use-npm"
+description = "npm command and package spec primitives for RustUse"
+publish = true
+autoexamples = false
+authors.workspace = true
+version.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/use-npm"
+keywords = ["npm", "javascript", "package"]
+categories = ["development-tools"]
+
+[[example]]
+name = "npm_basic_usage"
+path = "examples/basic_usage.rs"
+
+[lints]
+workspace = true
