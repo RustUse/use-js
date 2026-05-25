@@ -145,8 +145,8 @@ pub use use_bun::{BunCommand, BunLockfile, BunVersion};
 pub use use_deno::{DenoConfigFile, DenoPermission, DenoVersion};
 #[cfg(feature = "ecmascript")]
 pub use use_ecmascript::{
-    EcmaScriptEdition, EcmaScriptParseError, EcmaScriptTarget, EcmaScriptYear, ES2015, ES2016,
-    ES2017, ES2018, ES2019, ES2020, ES2021, ES2022, ES2023, ES2024, ES5, ESNEXT,
+    ES5, ES2015, ES2016, ES2017, ES2018, ES2019, ES2020, ES2021, ES2022, ES2023, ES2024, ESNEXT,
+    EcmaScriptEdition, EcmaScriptParseError, EcmaScriptTarget, EcmaScriptYear,
 };
 #[cfg(feature = "jquery")]
 pub use use_jquery::{
@@ -157,14 +157,14 @@ pub use use_jquery::{
 pub use use_js_export::{JsExportKind, JsExportSpecifier, JsExportStatementParts};
 #[cfg(feature = "identifier")]
 pub use use_js_identifier::{
-    is_ascii_js_identifier_continue, is_ascii_js_identifier_start, is_valid_ascii_js_identifier,
-    JsIdentifier, JsIdentifierError,
+    JsIdentifier, JsIdentifierError, is_ascii_js_identifier_continue, is_ascii_js_identifier_start,
+    is_valid_ascii_js_identifier,
 };
 #[cfg(feature = "import")]
 pub use use_js_import::{JsImportKind, JsImportSpecifier, JsImportStatementParts};
 #[cfg(feature = "keyword")]
 pub use use_js_keyword::{
-    is_js_keyword, is_js_reserved_word, JsKeyword, JsKeywordParseError, JsReservedWord,
+    JsKeyword, JsKeywordParseError, JsReservedWord, is_js_keyword, is_js_reserved_word,
 };
 #[cfg(feature = "module")]
 pub use use_js_module::{
